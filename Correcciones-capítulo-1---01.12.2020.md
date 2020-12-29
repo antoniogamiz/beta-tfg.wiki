@@ -26,6 +26,11 @@ Teniendo en cuenta estos incovenientes, se busca otra forma de obtener números 
 
 Los métodos digitales responden a una formulación matemática determinística, luego pierden la aleatoriedad. Pero le hemos exigido una serie de propiedades que suple esa pérdida.
 
-# Bugfixes
+### 1.2.2 Metodos digitales: Generadores congruenciales.
 
+A continuación vamos a describir una familia de generadores que han sido muy usados debido a que tienen una teoría muy desarrollada. Además, son muy fáciles de implementar y requieremente muy poca memoria para funcionar. 
+
+# Bugfixes
+ 
 - Bibliografía: usar números para referenciar.
+- Numeración de definiciones, teoremas y demases.
