@@ -30,6 +30,12 @@ Los métodos digitales responden a una formulación matemática determinística,
 
 A continuación vamos a describir una familia de generadores que han sido muy usados debido a que tienen una teoría muy desarrollada. Además, son muy fáciles de implementar y requieremente muy poca memoria para funcionar. 
 
+#### Linear-feedback shift register generators.
+
+Una vez definimos el LFSR, ahora como en los casos anteriores, lo que nos interesa es saber cuando se va a obtener un periodo maximo en este tipo de secuencias. Y para esto, el estudio se realiza a traves del campo de galois y todo ese rollo. También podemos poner el teorema de galois y referenciarlo. Lo que no sepamos justificar se pone: como dice gentle en tal, etc. Como hay una similitud con los polinomios, m no tiene por qué ser igual a 2 para lo del campo de galois. Se estudian los polinomios asociados a la secuencia. Hay un teorema que dice que si el polinomio es irreducible entonces el periodo es máximo, luego entonces tiene periodo 2^m-1.
+
+- Eliminar la parte del PRNG de linux que no pinta mucho.
+
 # Bugfixes
  
 - Bibliografía: usar números para referenciar.
