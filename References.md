@@ -1,0 +1,4 @@
+- https://amp.reddit.com/r/typescript/comments/b7ev00/a_raytracer_made_in_typescript_and_running_in_a/
+- https://docs.microsoft.com/es-es/visualstudio/test/writing-unit-tests-for-c-cpp?view=vs-2019
+- https://stackoverflow.com/questions/6528214/improving-performance-of-raytracing-hit-function
+- https://github.com/nicledomaS/CppProjectTemplate
